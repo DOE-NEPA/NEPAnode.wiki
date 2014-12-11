@@ -3,3 +3,4 @@
 * [Docs Google](https://cloud.google.com/docs/)
 * [APIs Google](https://developers.google.com/apis-explorer/#p/)
 * [Plus Google*](https://developers.google.com/+/)
+* [HOWTO Twitter](https://dev.twitter.com/overview/documentation)
