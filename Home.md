@@ -19,5 +19,6 @@ This Repository and its Wiki is an umbrella for the three NEPA projects:
 
 
 ## Requirements
+* [NEPAnode Projects](https://github.com/DOE-NEPA/rogue_geonode/wiki/Requirements)
 * [NEPAnode Public](https://github.com/DOE-NEPA/doe_geonode/wiki/Requirements)
 * [Single Sign-On](https://github.com/DOE-NEPA/nepanode/wiki/Authentication)
