@@ -1,7 +1,7 @@
 Welcome to the nepanode wiki!
 
 ## Overview
-This Repository and its Wiki is an umbrella for the three NEPA projects:
+This Repository and its Wiki are an umbrella for the three NEPA projects:
 * [NEPAnode MapWarper Site](http://warp.nepanode.anl.gov)
 * [NEPAnode Public Site](http://nepanode.anl.gov)
 * [NEPAnode Projects Site](http://projects.nepanode.anl.gov)
