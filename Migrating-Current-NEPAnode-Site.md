@@ -61,3 +61,30 @@ Followed additional instructions in [geonode_project README](https://github.com/
 > + override css and html templates
 > - base.html with site_base.html to override css script ref
 > - index.html with site_index.html to override django's template blocks to modify sites content
+
+##Adding Zinnia - 3rd Party Django Blogging App
+
+> Attempted to install using pip and pypi repository. Failed installation due to Django version requiring 1.7 instead of Geonode version used Django 1.6
+
+Reading Changelog for Zinnia located latest version of 0.14 which supported v1.6. Instead used specfic tagged version v0.14.3; rather than do this from a direct pip install via github.
+
+    pip install -e git://github.com/{ username }/{ reponame }.git@{ tag name }#egg={ desired egg name }
+
+I instead forked zinnia on github and installed locally using git checkout so to manage pull requests in the future.
+
+    git clone https://github.com/DOE-NEPA/django-blog-zinnia
+    git tag -l
+    git checkout tags/v0.14.3
+    cd django-blog-zinnia
+    sudo python setup.py install
+
+Edited settings.py and urls.py per Zinnia documentation on installation
+
+    cd /nepanode/nepanode
+    python manage.py syncdb
+    python manage.py collectstatic
+    sudo service apache2 restart
+
+Synced and installed without error running at url /blog/ still need to customize navigation tab and css
+
+> Geonode and all python applications will install into virtualenv directory at `> usr/lib/python2.7/site-packages`
