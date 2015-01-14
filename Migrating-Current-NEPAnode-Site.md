@@ -1,4 +1,4 @@
-# This page contains information on the current plans, steps, issues to the migrating of the [current NEPAnode site](http://nepanode.anl.gov) now running on:
+### This page contains information on the current plans, steps, issues to the migrating of the [current NEPAnode site](http://nepanode.anl.gov) now running on:
 +Geonode 2.0 
 -Geoserver 2.2.1
 +CentOS 6.5 
