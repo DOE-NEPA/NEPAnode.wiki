@@ -14,15 +14,16 @@ Deployed an Amazon EC2 instance using:
 + [Ubuntu 14.04 (LTS) 64-bit (HVM) ](https://aws.amazon.com/marketplace/pp/B00JV9TBA6/ref=portal_asin_url)
 - [Same used by FISMA Compliant version so to recreate later using Hardening Scripts](https://github.com/DOE-NEPA/ubuntu-lts)
 Built Geonode from testing ppa
-'''
-$ sudo add-apt-repository ppa:geonode/testing
-$ sudo apt-get update
-$ sudo apt-get install geonode 
-'''
+
+`$ sudo add-apt-repository ppa:geonode/testing`
+`$ sudo apt-get update`
+`$ sudo apt-get install geonode` 
 Updated IP with Amazon assigned Elastic IP
-'sudo geonode-updateip XXX.X.X.X'
+
+`sudo geonode-updateip XXX.X.X.X`
 Turned ubuntu user into geonode superuser
-'$ geonode createsuperuser'
+
+`$ geonode createsuperuser`
 Entered ubuntu user and set pass ...
 
 # Installed Geonode_Project template for Isolation and Customization in Virtualenvironment
