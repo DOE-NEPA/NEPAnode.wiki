@@ -14,6 +14,7 @@ Deployed an Amazon EC2 instance using:
 + [Ubuntu 14.04 (LTS) 64-bit (HVM) ](https://aws.amazon.com/marketplace/pp/B00JV9TBA6/ref=portal_asin_url)
 - [Same used by FISMA Compliant version so to recreate later using Hardening Scripts](https://github.com/DOE-NEPA/ubuntu-lts)
 1. Built Geonode from testing ppa
+    //
     $ sudo add-apt-repository ppa:geonode/testing
     $ sudo apt-get update
     $ sudo apt-get install geonode
