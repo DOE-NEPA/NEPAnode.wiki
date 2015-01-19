@@ -18,7 +18,7 @@ Built Geonode from testing ppa
 
     $ sudo add-apt-repository ppa:geonode/testing
     $ sudo apt-get update
-    $ sudo apt-get install geonode
+    $ sudo apt-get -y install geonode
 
 Updated IP with Amazon assigned Elastic IP
 
