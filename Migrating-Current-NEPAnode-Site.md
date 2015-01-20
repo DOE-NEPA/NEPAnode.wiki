@@ -88,3 +88,22 @@ Edited settings.py and urls.py per Zinnia documentation on installation
 Synced and installed without error running at url /blog/ still need to customize navigation tab and css
 
 > Geonode and all python applications will install into virtualenv directory at `> usr/lib/python2.7/site-packages`
+
+## Migrating NEPAnode Old Geoserver Data Directory to New Site
+
+First I created a snapshot of NEPAnode volume with Geoserver's Data Directory ~140GB, created a Volume from the snapshot in the same AWS Region as the new running NEPAnode site. Attached the volume to running instance. 
+
+Mounted the new volume
+
+`$ sudo su `
+`$ mount /dev/xvdf /media/oldnepanode`
+`$ cd /media/oldnepanode`
+
+Investigated the old running nepanode to locate geoserver's data directory and translating this to new mounted volume cd to parent directory at
+
+$ cd /media/oldnepanode/tomcat5/var/lib/tomcat5/webapps/geoserver/data
+
+Used Geoserver's Store import web interface to more easily browse directories to compare folders and files between data directories - see screenshot for path
+
+![Geoserver Store Import Browse Hack](https://cdn.mediacru.sh/u/udkFzJJIF-q9.jpeg)
+
