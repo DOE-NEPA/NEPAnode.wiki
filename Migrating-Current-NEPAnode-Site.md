@@ -95,15 +95,38 @@ First I created a snapshot of NEPAnode volume with Geoserver's Data Directory ~1
 
 Mounted the new volume
 
-`$ sudo su `
-`$ mount /dev/xvdf /media/oldnepanode`
-`$ cd /media/oldnepanode`
+    $ sudo su
+    $ mount /dev/xvdf /media/oldnepanode
+    $ cd /media/oldnepanode
 
 Investigated the old running nepanode to locate geoserver's data directory and translating this to new mounted volume cd to parent directory at
 
-$ cd /media/oldnepanode/tomcat5/var/lib/tomcat5/webapps/geoserver/data
+    $ cd /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/
 
-Used Geoserver's Store import web interface to more easily browse directories to compare folders and files between data directories - see screenshot for path
+Used Geoserver's Store import web interface to more easily browse directories to compare folders and files between data directories - see screenshot for path (Geoserver Admin -> Stores -> New Store -> Shapefile -> Browse)...
 
-![Geoserver Store Import Browse Hack](https://cdn.mediacru.sh/u/udkFzJJIF-q9.jpeg)
+Discovered that new site structures Geoserver's workspaces differently
 
+Old (lefthand in pic below) =  workspaces/ geonode/
+New (righthand in pic below)=  workspaces/ geonode/ datastore/
+
+![Old Geoserver (Left) New (Right)](https://cdn.mediacru.sh/-/-066FM-SgslX.jpeg)
+
+Since only one test layer existed deleted the test layers from new nepanode site prior to copying the contents from the old contents 
+
+**For Raster Data - [List of Raster Data Migrated](https://gist.github.com/DOE-NEPA/309e55eb1362da35bead)**
+
+`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/data/default/. /usr/share/geoserver/data/data/geonode/`
+
+**For Vector Data - [List of Vector Data Migrated](https://gist.github.com/DOE-NEPA/d4cc53dc021d81ed3752)**
+
+`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/workspaces/geonode/geonode2_upload/. /usr/share/geoserver/data/workspaces/geonode/datastore/`
+
+**For Style Sheets and Metadata (SLD & XML) - [List of SLD and XML Files Migrated](https://gist.github.com/DOE-NEPA/7b2f472ad73b699fe114)**
+
+`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/styles/. /usr/share/geoserver/styles/`
+
+**Next Step... Migrate the PostGIS 9.2 tables to PostGIS 9.3**
+
+Old = /media/oldnepanode/pgsql/var/lib/pgsql/data
+New = /var/lib/postgresql/9.3/main
