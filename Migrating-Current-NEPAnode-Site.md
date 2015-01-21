@@ -20,15 +20,15 @@ Built Geonode from testing ppa
     $ sudo apt-get update
     $ sudo apt-get -y install geonode
 
-Updated IP with Amazon assigned Elastic IP
-
-    $ sudo geonode-updateip XXX.X.X.X
- 
 Turned ubuntu user into geonode superuser
 
     $ geonode createsuperuser
 
-Entered ubuntu user and set pass ...
+Updated IP with Amazon assigned Elastic IP
+
+    $ sudo geonode-updateip XXX.X.X.X
+ 
+Entered "Ubuntu" as user and set pass ...
 
 ## Installed Geonode_Project template for Isolation and Customization in Virtualenvironment
 > Initially tried without virtualenv but system default installed WSGI python web server adapter against Python 3.4 causing errors
