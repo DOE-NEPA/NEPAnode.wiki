@@ -50,7 +50,7 @@ Then cd into virtualenv home
 
 [Used 2.4 Branch from Simone's repository as the template geonode_project](https://github.com/simod/geonode-project/tree/2.4)
 
-    $ django-admin startproject my_geonode --template=https://github.com/simod/geonode-project/archive/2.4.zip -epy,rst
+    $ django-admin startproject nepanode --template=https://github.com/simod/geonode-project/archive/2.4.zip -epy,rst
     $ sudo pip install -e nepanode
 
 Followed additional instructions in [geonode_project README](https://github.com/simod/geonode-project/tree/2.4#usage) to modify apache WSGI path... 
