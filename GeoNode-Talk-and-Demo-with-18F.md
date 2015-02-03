@@ -15,8 +15,8 @@
 
 ## Slides
 
-[NEPAnode - Dept of Energy's Geonode Implementation for Environmental Reviews and Permitting](https://docs.google.com/presentation/d/1RPxA6pPPy_gLD6WM9UxG_aJdIGB4pNEsWCQ_d_xXTZ4/pub?start=false&loop=false&delayms=3000)
-[The Distributed Open Unified Government Network (DougN) - Interagency effort to combine GeoNode and CKAN to provide a free and open source open data infrastructure](https://docs.google.com/presentation/d/1qxE1zLvWc17RrH5OcvRfzmQ4FxEpnuj9ELUQzEiuBTI/pub?start=false&loop=false&delayms=3000)
+* [NEPAnode - Dept of Energy's Geonode Implementation for Environmental Reviews and Permitting](https://docs.google.com/presentation/d/1RPxA6pPPy_gLD6WM9UxG_aJdIGB4pNEsWCQ_d_xXTZ4/pub?start=false&loop=false&delayms=3000)
+* [The Distributed Open Unified Government Network (DougN) - Interagency effort to combine GeoNode and CKAN to provide a free and open source open data infrastructure](https://docs.google.com/presentation/d/1qxE1zLvWc17RrH5OcvRfzmQ4FxEpnuj9ELUQzEiuBTI/pub?start=false&loop=false&delayms=3000)
 
 ## Public GeoNode Implementations
 
