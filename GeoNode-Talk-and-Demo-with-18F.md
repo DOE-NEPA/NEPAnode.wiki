@@ -29,4 +29,5 @@
 
 * [NOAA.data.gov - NOAA's Agency level CKAN deployment which harvest NOAAnode their GeoNode implementation ](http://noaa.data.gov)
 * [NEPAnode MapWarper Site - crowdsourcing web app for geo-referencing historic and maps and images](http://warp.nepanode.anl.gov)
+* [Icon Commons - alpha django app for geonode to manage available map markers](https://github.com/DOE-NEPA/NEPAnode-MapIcons)
 * [List of 70+ Federal GIS Servers] (https://docs.google.com/spreadsheets/d/1duWQoCa2i9vX27UHvCBcC4A29U8_gmVnbSy4hFhHwA8/edit?usp$#gid=2)
