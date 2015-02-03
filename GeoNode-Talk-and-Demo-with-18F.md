@@ -4,7 +4,7 @@
 * GeoNode facilitates the data... awareness, discovery, centralization, standardization, and accessibility within our organization by providing a clear process for uploading and collaboratively maintaining geospatial information, data, metadata, and styling.
 * Uploaded data becomes immediately available to others to access as a download service (supporting 10 open formats) or as a web service (5 open standards). Metadata is entered in a form and can then be harvested by CKAN to register the metadata and data download and service endpoints.
 
-# Geonode 2015 Code Sprint and Deployment Methods
+# Geonode 2015 Code Sprint
 * [Agenda and Deployment Methods](https://github.com/GeoNode/geonode/wiki/GeoNode-Code-Sprint-&-Summit,-2015)
 
 Deployment scripts are available for Vagrant, Docker, or Walk-through/Documentation
