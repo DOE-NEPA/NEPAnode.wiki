@@ -5,10 +5,13 @@
 * Uploaded data becomes immediately available to others to access as a download service (supporting 10 open formats) or as a web service (5 open standards). Metadata is entered in a form and can then be harvested by CKAN to register the metadata and data download and service endpoints.
 
 # Geonode 2015 Code Sprint and Deployment Methods
-[Agenda and Dev Deployment Methods - Vagrant/Docker/Documentation](https://github.com/GeoNode/geonode/wiki/GeoNode-Code-Sprint-&-Summit,-2015)
+* [Agenda and Deployment Methods](https://github.com/GeoNode/geonode/wiki/GeoNode-Code-Sprint-&-Summit,-2015)
 
-[Geonode Github](https://github.com/GeoNode/geonode)
-[Geonode Homepage](http://geonode.org/)
+`Deployment scripts are available for Vagrant, Docker, or Walk-through/Documentation`
+
+* [Geonode Github](https://github.com/GeoNode/geonode)
+* [Geonode Documentation](https://geonode.readthedocs.org/en/master/)
+* [Geonode Homepage](http://geonode.org/)
 
 ## Slides
 
