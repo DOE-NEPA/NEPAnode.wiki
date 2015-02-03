@@ -7,7 +7,7 @@
 # Geonode 2015 Code Sprint and Deployment Methods
 * [Agenda and Deployment Methods](https://github.com/GeoNode/geonode/wiki/GeoNode-Code-Sprint-&-Summit,-2015)
 
-`Deployment scripts are available for Vagrant, Docker, or Walk-through/Documentation`
+Deployment scripts are available for Vagrant, Docker, or Walk-through/Documentation
 
 * [Geonode Github](https://github.com/GeoNode/geonode)
 * [Geonode Documentation](https://geonode.readthedocs.org/en/master/)
