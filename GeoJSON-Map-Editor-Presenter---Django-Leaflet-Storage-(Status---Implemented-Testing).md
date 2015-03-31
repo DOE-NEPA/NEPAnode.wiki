@@ -36,3 +36,5 @@ Map Annotation/presentation with attribute injection into a MarkDown template (i
 * Leverage django-leaflet-storage's pre-configured social authentication (python-social-auth) to allow social auth for entire geonode.
 * Add WMS preview table with user provided URL to register available layers from nepanode via response GetCapabilities.
 * Based on WMS layers create a templated/construct URL that will
+
+![Django-Leaflet-Storage and Leaflet-Storage Map Client](http://i.imgur.com/a0mSrJv.jpg)
