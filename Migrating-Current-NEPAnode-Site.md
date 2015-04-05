@@ -116,11 +116,12 @@ Since only one test layer existed deleted the test layers from new nepanode site
 
 **For Raster Data - [List of Raster Data Migrated](https://gist.github.com/DOE-NEPA/309e55eb1362da35bead)**
 
-`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/data/default/. /usr/share/geoserver/data/data/geonode/`
+`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/data/default/. 
+/var/lib/geoserver_data/data/geonode/`
 
 **For Vector Data - [List of Vector Data Migrated](https://gist.github.com/DOE-NEPA/d4cc53dc021d81ed3752)**
 
-`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/workspaces/geonode/geonode2_upload/. /usr/share/geoserver/data/workspaces/geonode/datastore/`
+`$ cp -a /media/oldnepanode/src/noaa_geonode/geoserver/geoserver/data/workspaces/geonode/geonode2_upload/. /var/lib/geoserver_data/data/geonode/datastore/`
 
 **For Style Sheets and Metadata (SLD & XML) - [List of SLD and XML Files Migrated](https://gist.github.com/DOE-NEPA/7b2f472ad73b699fe114)**
 
