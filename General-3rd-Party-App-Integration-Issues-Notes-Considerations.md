@@ -1,6 +1,12 @@
 Here’s a comparison of the tables used by each app: geonode, helpdesk, and zinnia:
 
-GEONODE	HELPDESK	ZINNIA
+### Columns
+
+1. GEONODE	
+2. HELPDESK	
+3. ZINNIA
+
+
 account_account		
 account_accountdeletion		
 account_emailaddress		
@@ -15,12 +21,15 @@ agon_ratings_rating
 announcements_announcement		
 announcements_dismissal		
 
-auth_group	        auth_group	        auth_group
-auth_group_permissions	auth_group_permissions	auth_group_permissions
-auth_permission	        auth_permission	        auth_permission
-	                auth_user	        auth_user
-	                auth_user_groups	auth_user_groups
-	                auth_user_user_permissions	auth_user_user_permissions
+## Issue is here:
+
+auth_group	        **auth_group**	                _auth_group_
+auth_group_permissions	**auth_group_permissions**	_auth_group_permissions_
+auth_permission	        **auth_permission**	        _auth_permission_
+	                **auth_user**	                _auth_user_
+	                **auth_user_groups**	        _auth_user_groups_
+	                **auth_user_user_permissions**	_auth_user_user_permissions_
+
 
 avatar_avatar		
 base_contactrole		
