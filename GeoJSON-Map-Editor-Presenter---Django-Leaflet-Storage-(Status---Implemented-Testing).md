@@ -1,5 +1,8 @@
 This addition was implemented ~3/20 and has been successfully installed alongside Geonode on the soon to be production NEPAnode2 Test site (link above).
 
+# [Project Fork of Django-Leaflet-Storage](https://github.com/JJediny/django-leaflet-storage)
+# [Project Fork of Leaflet-Storage](https://github.com/JJediny/Leaflet.Storage)
+
 ## Install django-leaflet-storage and leaflet-storage map client (on github)
 Completed 3/23/15 - Need to transfer notes into docs
 Example - http://54.197.226.56/geojson/map/new
